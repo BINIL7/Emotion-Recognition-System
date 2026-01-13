@@ -1,0 +1,5 @@
+*.pkl
+*.wav
+*.webm
+__pycache__/
+.env

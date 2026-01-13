@@ -1,0 +1,111 @@
+# Emotion Recognition from Voice using Machine Learning
+
+## Project Description
+This project is a simple Emotion Recognition System that identifies human emotions from voice signals using machine learning techniques.  
+The application is developed using Python and Streamlit and works with audio (.wav) files.
+
+The system supports:
+- Training a machine learning model using an emotion-based audio dataset
+- Recording voice using a microphone
+- Uploading audio files
+- Predicting emotion from voice input
+
+---
+
+## Technologies Used
+- Python
+- Streamlit
+- Librosa
+- NumPy
+- Scikit-learn
+- Joblib
+- Pydub
+- streamlit-mic-recorder
+
+---
+
+## Dataset Structure
+The dataset folder should be arranged as shown below:
+
+emotion/
+- happy/
+  - sample1.wav
+  - sample2.wav
+- sad/
+  - sample1.wav
+- angry/
+  - sample1.wav
+
+Each folder name represents an emotion label and contains WAV audio files.
+
+---
+
+## Feature Extraction
+The project uses MFCC (Mel Frequency Cepstral Coefficients) features extracted from audio signals.  
+These features represent the characteristics of human speech and are commonly used in audio classification tasks.
+
+---
+
+## Machine Learning Model
+- Algorithm: Support Vector Machine (SVM)
+- Kernel: Linear
+- Feature Scaling: StandardScaler
+- Label Encoding: LabelEncoder
+- Train-Test Split: 80% training, 20% testing
+
+---
+
+## How to Run the Project
+
+### 1. Install Required Libraries
+pip install streamlit librosa numpy scikit-learn joblib pydub streamlit-mic-recorder
+
+---
+
+### 2. Run the Application
+streamlit run app.py
+
+---
+
+### 3. Train the Model
+- Enter the dataset folder path (example):
+  C:/BINIL/mlproject/emotion
+- Click the Train button
+- Model files will be generated automatically:
+  - model.pkl
+  - scaler.pkl
+  - encoder.pkl
+
+---
+
+### 4. Test Emotion Recognition
+- Record audio using microphone OR
+- Upload a WAV file
+- The predicted emotion will be displayed
+
+---
+
+## Output
+The application displays the predicted emotion based on the voice input provided by the user.
+
+---
+
+## Advantages
+- Easy to use interface
+- Real-time emotion prediction
+- Suitable for beginners
+- Useful for academic mini-projects
+
+---
+
+## Future Enhancements
+- Display confidence percentage
+- Support more emotion categories
+- Improve accuracy with larger datasets
+- Implement deep learning models
+
+---
+
+## Conclusion
+This project demonstrates the application of machine learning and audio signal processing for recognizing human emotions from voice.  
+It is useful for learning purposes and academic projects.
